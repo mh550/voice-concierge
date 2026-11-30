@@ -87,7 +87,7 @@ laptop or phone, and 189 features passed in 4 days at about 3 dollars each.
 Source: projects.ts (slug: home-media-server)
 Source: resume-v4.md
 
-Personal (https://github.com/mh550/dj-crate-streaming), November 2025 to present. A music library he hosts at home
+Personal (https://github.com/mh550/dj-crate-streaming), September 2026 to present. A music library he hosts at home
 and streams to his phone, with Docker Compose behind Tailscale. Flagging a playlist as a crate queues its missing
 tracks; a worker downloads, verifies and files them. Only decode-identical audio is deduped, and the pipeline never
 deletes from the library.

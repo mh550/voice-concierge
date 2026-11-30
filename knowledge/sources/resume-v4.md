@@ -25,7 +25,7 @@ mherron734@gmail.com | www.mherron.dev | github.com/mh550 | /in/mherron734
 * Designed agent memory through context engineering: a fresh context window per feature, rebuilt from durable on-disk state, with project rules as procedural memory and run retros as episodic memory.
 * Runs remote-first on my home server, steered from laptop or phone via push alerts and a per-run inbox; parallel runs share one usage-limit gate with backoff; 189 features passed in 4 days at ~$3 each.
 
-**Self-Hosted Music Server & DJ Pipeline | github.com/mh550/dj-crate-streaming** *November 2025 - present*
+**Self-Hosted Music Server & DJ Pipeline | github.com/mh550/dj-crate-streaming** *September 2026 - present*
 
 * Self-hosted streaming + DJ ‘crate’ preparation pipeline using Docker Compose behind Tailscale: flagging a playlist as a crate enqueues its missing tracks; a worker container downloads, verifies, and files them.
 * Song/version/copy identity model dedupes only decode-identical audio; downloads verified by ffmpeg decode analysis and acoustic fingerprint; 1,500+ offline tests on fakes built from captured live responses.
